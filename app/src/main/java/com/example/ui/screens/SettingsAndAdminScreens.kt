@@ -365,7 +365,7 @@ fun SettingsScreen(
         item {
             SettingCard(title = if (isId) "Mode Performa" else "Performance Mode") {
                 val desc = when (prefs.performanceMode) {
-                    performanceMode.AUTO -> if (isId) "Otomatis: efek kaca dibatasi ke tingkat ringan." else "Auto: glass effects capped at light."
+                    PerformanceMode.AUTO -> if (isId) "Otomatis: efek kaca dibatasi ke tingkat ringan." else "Auto: glass effects capped at light."
                     PerformanceMode.LITE -> if (isId) "Super ringan: matikan blur, bayangan & animasi untuk fps paling stabil." else "Ultra-light: disables blur, shadows & animations for smoothest fps."
                     PerformanceMode.BALANCED -> if (isId) "Seimbang: tampilan bersih dengan efek ringan." else "Balanced: crisp UI with lightweight effects."
                     PerformanceMode.FULL -> if (isId) "Penuh: aktifkan efek kaca & animasi halus maksimal." else "Full: enables maximum glass effects & fluid animations."
